@@ -1,0 +1,20 @@
+INSERT INTO MEMBER 
+VALUES (SEQ_USERNO.NEXTVAL, 'user01', 'user01','홍길동', 'user01@naver.com',NULL, SYSDATE, 'N',NULL);
+INSERT INTO MEMBER 
+VALUES (SEQ_USERNO.NEXTVAL, 'user02', 'user02','탁준영', 'user02@naver.com',NULL, SYSDATE, 'N',NULL);
+INSERT INTO MEMBER 
+VALUES (SEQ_USERNO.NEXTVAL, 'user03', 'user03','김남길', 'user03@naver.com',NULL, SYSDATE, 'N',NULL);
+INSERT INTO MEMBER 
+VALUES (SEQ_USERNO.NEXTVAL, 'user04', 'user04','강동호', 'user04@naver.com',NULL, SYSDATE, 'N',NULL);
+INSERT INTO MEMBER 
+VALUES (SEQ_USERNO.NEXTVAL, 'user05', 'user05','유재순', 'user05@naver.com',NULL, SYSDATE, 'N',NULL);
+INSERT INTO MEMBER 
+VALUES (SEQ_USERNO.NEXTVAL, 'user06', 'user06','최원정', 'user06@naver.com',NULL, SYSDATE, 'N',NULL);
+INSERT INTO MEMBER 
+VALUES (SEQ_USERNO.NEXTVAL, 'user07', 'user07','안송이', 'user07@naver.com',NULL, SYSDATE, 'N',NULL);
+INSERT INTO MEMBER 
+VALUES (SEQ_USERNO.NEXTVAL, 'user08', 'user08','박소연', 'user08@naver.com',NULL, SYSDATE, 'N',NULL);
+INSERT INTO MEMBER 
+VALUES (SEQ_USERNO.NEXTVAL, 'user09', 'user09','양영주', 'user09@naver.com',NULL, SYSDATE, 'N',NULL);
+INSERT INTO MEMBER 
+VALUES (SEQ_USERNO.NEXTVAL, 'user10', 'user10','신윤주', 'user10@naver.com',NULL, SYSDATE, 'N',NULL);

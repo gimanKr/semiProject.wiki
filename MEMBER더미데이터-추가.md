@@ -1,4 +1,6 @@
 INSERT INTO MEMBER 
+VALUES (SEQ_USERNO.NEXTVAL, 'admin', '1234','관리자', 'admin@naver.com',NULL, SYSDATE, 'N',NULL);
+INSERT INTO MEMBER 
 VALUES (SEQ_USERNO.NEXTVAL, 'user01', 'user01','홍길동', 'user01@naver.com',NULL, SYSDATE, 'N',NULL);
 INSERT INTO MEMBER 
 VALUES (SEQ_USERNO.NEXTVAL, 'user02', 'user02','탁준영', 'user02@naver.com',NULL, SYSDATE, 'N',NULL);

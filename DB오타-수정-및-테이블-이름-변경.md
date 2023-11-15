@@ -73,7 +73,6 @@ CREATE TABLE CHART (
 	CHART_NO   NUMBER NOT NULL,
 	CHART_TIME NUMBER NOT NULL,
 	CHART_TARGET VARCHAR(100) NOT NULL, -- 가슴 어깨 등 이두 삼두 하체로 구분,
-    CHECK(CHART_TARGET IN('가슴','어깨','등','이두','삼두','하체')),
 	CHART_DAY DATE DEFAULT SYSDATE NOT NULL,	
 	USER_NO	NUMBER	NOT NULL	--어떤 유저가 해당운동을 했는지 확인하기 위한 외래키
 );
